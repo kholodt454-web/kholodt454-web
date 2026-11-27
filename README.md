@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Kholoud Tarek 👋
 
-<!--
-**kholodt454-web/kholodt454-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI Engineer | Computer Science Learner
 
-Here are some ideas to get you started:
+I'm a Mass Communication graduate specializing in Public Relations, currently exploring the world of Computer Science and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building my technical foundation through self-study, practical exercises, and continuous learning.
+
+### 📚 Currently Learning
+
+- Python Programming
+- NumPy
+- Pandas
+- Data Analysis
+- Jupyter Notebook
+
+### 🎯 My Learning Goals
+
+- Computer Science Fundamentals
+- Data Structures & Algorithms
+- SQL & Databases
+- Git & GitHub
+- Linear Algebra & Statistics
+- Machine Learning
+- Deep Learning
+
+### 💡 My Learning Philosophy
+
+- Learn by doing.
+- Practice through coding challenges.
+- Build projects step by step.
+- Document every learning milestone.
+
+### 🚀 My Goal
+
+To become an AI Engineer with strong Computer Science foundations and the ability to develop practical AI solutions.
+
+### 🤝 Let's Connect
+
+I'm always interested in learning, sharing knowledge, and connecting with people in technology.
